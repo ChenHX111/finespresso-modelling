@@ -1,0 +1,11 @@
+# Skip files with very long names
+*Level_0_*.png
+*Level_1_*.png
+*Level_2_*.png
+*('PCA_0', 'PCA_1')*
+
+# Skip large binary files that might cause issues
+*.pkl
+
+# Skip problematic directories with long filenames
+Topic_Experiments/Topic_Experiments/

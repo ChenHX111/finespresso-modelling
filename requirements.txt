@@ -1,0 +1,35 @@
+# Financial News Optimization Project - Requirements
+# Core data science and machine learning packages
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+scipy==1.13.1
+
+# Text processing and NLP
+nltk==3.9.1
+
+# Genetic algorithms and optimization
+inspyred==1.0.1
+
+# Jupyter ecosystem
+jupyter==1.0.0
+jupyterlab==4.2.5
+notebook==7.2.2
+ipykernel==6.28.0
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.24.1
+
+# Progress bars and utilities
+tqdm==4.66.5
+psutil==5.9.0
+
+# Data handling and storage
+pickle-mixin  # Built-in with Python
+openpyxl==3.1.5
+
+# System utilities
+typing_extensions==4.11.0
+regex==2024.9.11
